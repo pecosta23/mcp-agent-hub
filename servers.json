@@ -1,0 +1,7 @@
+{
+  "servers": {
+    "finance": {"command": "python", "args": ["-m", "servers.finance_br"]},
+    "cnpj":    {"command": "python", "args": ["-m", "servers.cnpj"]},
+    "notes":   {"command": "python", "args": ["-m", "servers.notes"], "env": {"NOTES_DB": "notes.db"}}
+  }
+}
